@@ -10,8 +10,9 @@ declare config
 bashio::net.wait_for 28765 127.0.0.1 300
 
 # Create discovery config payload for Home Assistant
-config=$(bashio::var.json \
-    url "http://127.0.0.1:28765"
+config=$(
+    bashio::var.json \
+        url "http://127.0.0.1:28765"
 )
 
 # Send discovery info
